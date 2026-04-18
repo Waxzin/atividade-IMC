@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "atividade-IMC", "atividade-IMC.csproj", "{4E706616-A73B-2A5B-8A01-3B5F54934BFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E706616-A73B-2A5B-8A01-3B5F54934BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E706616-A73B-2A5B-8A01-3B5F54934BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E706616-A73B-2A5B-8A01-3B5F54934BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E706616-A73B-2A5B-8A01-3B5F54934BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28975348-B494-455D-9FE7-B4C4D1FD6069}
+	EndGlobalSection
+EndGlobal
