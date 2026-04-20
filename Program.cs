@@ -8,7 +8,6 @@ double altura = Convert.ToDouble(alturaPessoa);
 
 double peso = Convert.ToDouble(pesoPessoa); 
 
- Console.WriteLine($"{altura} / {peso} ");
+int resultado = Convert.ToInt32(peso / (altura * altura));
 
-
-
+ Console.WriteLine($"este é seu IMC: {resultado} KG/m²");
